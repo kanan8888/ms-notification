@@ -1,1 +1,3 @@
-spring.application.name=ms-notification
+spring:
+  profiles:
+    active: dev
